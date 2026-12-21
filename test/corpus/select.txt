@@ -1,0 +1,5 @@
+===
+select
+===
+create table t1(a any) strict;
+---

@@ -1,0 +1,4667 @@
+[
+  {
+    "type": "alter_add",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "ADD",
+          "named": true
+        },
+        {
+          "type": "ALTER",
+          "named": true
+        },
+        {
+          "type": "TABLE",
+          "named": true
+        },
+        {
+          "type": "fullname",
+          "named": true
+        },
+        {
+          "type": "kwcolumn_opt",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        },
+        {
+          "type": "typetoken",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "anylist",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "ANY",
+          "named": true
+        },
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "anylist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "as",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "AS",
+          "named": true
+        },
+        {
+          "type": "ID",
+          "named": true
+        },
+        {
+          "type": "STRING",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "autoinc",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "AUTOINCR",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "between_op",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "BETWEEN",
+          "named": true
+        },
+        {
+          "type": "NOT",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "carglist",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "carglist",
+          "named": true
+        },
+        {
+          "type": "ccons",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "case_else",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "ELSE",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "case_exprlist",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "THEN",
+          "named": true
+        },
+        {
+          "type": "WHEN",
+          "named": true
+        },
+        {
+          "type": "case_exprlist",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "case_operand",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "expr",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "ccons",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "ALWAYS",
+          "named": true
+        },
+        {
+          "type": "AS",
+          "named": true
+        },
+        {
+          "type": "CHECK",
+          "named": true
+        },
+        {
+          "type": "COLLATE",
+          "named": true
+        },
+        {
+          "type": "CONSTRAINT",
+          "named": true
+        },
+        {
+          "type": "DEFAULT",
+          "named": true
+        },
+        {
+          "type": "GENERATED",
+          "named": true
+        },
+        {
+          "type": "ID",
+          "named": true
+        },
+        {
+          "type": "INDEXED",
+          "named": true
+        },
+        {
+          "type": "KEY",
+          "named": true
+        },
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "MINUS",
+          "named": true
+        },
+        {
+          "type": "NOT",
+          "named": true
+        },
+        {
+          "type": "NULL",
+          "named": true
+        },
+        {
+          "type": "PLUS",
+          "named": true
+        },
+        {
+          "type": "PRIMARY",
+          "named": true
+        },
+        {
+          "type": "REFERENCES",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "STRING",
+          "named": true
+        },
+        {
+          "type": "UNIQUE",
+          "named": true
+        },
+        {
+          "type": "autoinc",
+          "named": true
+        },
+        {
+          "type": "defer_subclause",
+          "named": true
+        },
+        {
+          "type": "eidlist_opt",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        },
+        {
+          "type": "generated",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        },
+        {
+          "type": "onconf",
+          "named": true
+        },
+        {
+          "type": "refargs",
+          "named": true
+        },
+        {
+          "type": "sortorder",
+          "named": true
+        },
+        {
+          "type": "term",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "cmd",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "ADD",
+          "named": true
+        },
+        {
+          "type": "ALTER",
+          "named": true
+        },
+        {
+          "type": "ANALYZE",
+          "named": true
+        },
+        {
+          "type": "AS",
+          "named": true
+        },
+        {
+          "type": "ATTACH",
+          "named": true
+        },
+        {
+          "type": "BEGIN",
+          "named": true
+        },
+        {
+          "type": "CHECK",
+          "named": true
+        },
+        {
+          "type": "COMMIT",
+          "named": true
+        },
+        {
+          "type": "CONSTRAINT",
+          "named": true
+        },
+        {
+          "type": "CREATE",
+          "named": true
+        },
+        {
+          "type": "DEFAULT",
+          "named": true
+        },
+        {
+          "type": "DELETE",
+          "named": true
+        },
+        {
+          "type": "DETACH",
+          "named": true
+        },
+        {
+          "type": "DROP",
+          "named": true
+        },
+        {
+          "type": "END",
+          "named": true
+        },
+        {
+          "type": "EQ",
+          "named": true
+        },
+        {
+          "type": "FROM",
+          "named": true
+        },
+        {
+          "type": "INDEX",
+          "named": true
+        },
+        {
+          "type": "INTO",
+          "named": true
+        },
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "NOT",
+          "named": true
+        },
+        {
+          "type": "NULL",
+          "named": true
+        },
+        {
+          "type": "ON",
+          "named": true
+        },
+        {
+          "type": "PRAGMA",
+          "named": true
+        },
+        {
+          "type": "REINDEX",
+          "named": true
+        },
+        {
+          "type": "RELEASE",
+          "named": true
+        },
+        {
+          "type": "RENAME",
+          "named": true
+        },
+        {
+          "type": "ROLLBACK",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "SAVEPOINT",
+          "named": true
+        },
+        {
+          "type": "SET",
+          "named": true
+        },
+        {
+          "type": "TABLE",
+          "named": true
+        },
+        {
+          "type": "TO",
+          "named": true
+        },
+        {
+          "type": "TRIGGER",
+          "named": true
+        },
+        {
+          "type": "UPDATE",
+          "named": true
+        },
+        {
+          "type": "VACUUM",
+          "named": true
+        },
+        {
+          "type": "VALUES",
+          "named": true
+        },
+        {
+          "type": "VIEW",
+          "named": true
+        },
+        {
+          "type": "alter_add",
+          "named": true
+        },
+        {
+          "type": "carglist",
+          "named": true
+        },
+        {
+          "type": "create_table",
+          "named": true
+        },
+        {
+          "type": "create_table_args",
+          "named": true
+        },
+        {
+          "type": "create_vtab",
+          "named": true
+        },
+        {
+          "type": "database_kw_opt",
+          "named": true
+        },
+        {
+          "type": "dbnm",
+          "named": true
+        },
+        {
+          "type": "eidlist_opt",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        },
+        {
+          "type": "from",
+          "named": true
+        },
+        {
+          "type": "fullname",
+          "named": true
+        },
+        {
+          "type": "idlist_opt",
+          "named": true
+        },
+        {
+          "type": "ifexists",
+          "named": true
+        },
+        {
+          "type": "ifnotexists",
+          "named": true
+        },
+        {
+          "type": "indexed_opt",
+          "named": true
+        },
+        {
+          "type": "insert_cmd",
+          "named": true
+        },
+        {
+          "type": "key_opt",
+          "named": true
+        },
+        {
+          "type": "kwcolumn_opt",
+          "named": true
+        },
+        {
+          "type": "minus_num",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        },
+        {
+          "type": "nmnum",
+          "named": true
+        },
+        {
+          "type": "onconf",
+          "named": true
+        },
+        {
+          "type": "orconf",
+          "named": true
+        },
+        {
+          "type": "returning",
+          "named": true
+        },
+        {
+          "type": "savepoint_opt",
+          "named": true
+        },
+        {
+          "type": "select",
+          "named": true
+        },
+        {
+          "type": "setlist",
+          "named": true
+        },
+        {
+          "type": "sortlist",
+          "named": true
+        },
+        {
+          "type": "temp",
+          "named": true
+        },
+        {
+          "type": "trans_opt",
+          "named": true
+        },
+        {
+          "type": "transtype",
+          "named": true
+        },
+        {
+          "type": "trigger_cmd_list",
+          "named": true
+        },
+        {
+          "type": "trigger_decl",
+          "named": true
+        },
+        {
+          "type": "uniqueflag",
+          "named": true
+        },
+        {
+          "type": "upsert",
+          "named": true
+        },
+        {
+          "type": "vinto",
+          "named": true
+        },
+        {
+          "type": "vtabarglist",
+          "named": true
+        },
+        {
+          "type": "where_opt",
+          "named": true
+        },
+        {
+          "type": "where_opt_ret",
+          "named": true
+        },
+        {
+          "type": "with",
+          "named": true
+        },
+        {
+          "type": "xfullname",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "collate",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "COLLATE",
+          "named": true
+        },
+        {
+          "type": "ID",
+          "named": true
+        },
+        {
+          "type": "STRING",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "columnlist",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "COMMA",
+          "named": true
+        },
+        {
+          "type": "carglist",
+          "named": true
+        },
+        {
+          "type": "columnlist",
+          "named": true
+        },
+        {
+          "type": "columnname",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "columnname",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "nm",
+          "named": true
+        },
+        {
+          "type": "typetoken",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "conslist",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "conslist",
+          "named": true
+        },
+        {
+          "type": "tcons",
+          "named": true
+        },
+        {
+          "type": "tconscomma",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "conslist_opt",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "COMMA",
+          "named": true
+        },
+        {
+          "type": "conslist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "create_table",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "CREATE",
+          "named": true
+        },
+        {
+          "type": "TABLE",
+          "named": true
+        },
+        {
+          "type": "dbnm",
+          "named": true
+        },
+        {
+          "type": "ifnotexists",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        },
+        {
+          "type": "temp",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "create_table_args",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "AS",
+          "named": true
+        },
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "columnlist",
+          "named": true
+        },
+        {
+          "type": "conslist_opt",
+          "named": true
+        },
+        {
+          "type": "select",
+          "named": true
+        },
+        {
+          "type": "table_option_set",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "create_vtab",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "CREATE",
+          "named": true
+        },
+        {
+          "type": "TABLE",
+          "named": true
+        },
+        {
+          "type": "USING",
+          "named": true
+        },
+        {
+          "type": "VIRTUAL",
+          "named": true
+        },
+        {
+          "type": "dbnm",
+          "named": true
+        },
+        {
+          "type": "ifnotexists",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "database_kw_opt",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "DATABASE",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "dbnm",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "DOT",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "defer_subclause",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "DEFERRABLE",
+          "named": true
+        },
+        {
+          "type": "NOT",
+          "named": true
+        },
+        {
+          "type": "init_deferred_pred_opt",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "defer_subclause_opt",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "defer_subclause",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "distinct",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "ALL",
+          "named": true
+        },
+        {
+          "type": "DISTINCT",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "eidlist",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "COMMA",
+          "named": true
+        },
+        {
+          "type": "collate",
+          "named": true
+        },
+        {
+          "type": "eidlist",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        },
+        {
+          "type": "sortorder",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "eidlist_opt",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "eidlist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "explain",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "EXPLAIN",
+          "named": true
+        },
+        {
+          "type": "PLAN",
+          "named": true
+        },
+        {
+          "type": "QUERY",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "expr",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "AND",
+          "named": true
+        },
+        {
+          "type": "AS",
+          "named": true
+        },
+        {
+          "type": "BITAND",
+          "named": true
+        },
+        {
+          "type": "BITNOT",
+          "named": true
+        },
+        {
+          "type": "BITOR",
+          "named": true
+        },
+        {
+          "type": "BY",
+          "named": true
+        },
+        {
+          "type": "CASE",
+          "named": true
+        },
+        {
+          "type": "CAST",
+          "named": true
+        },
+        {
+          "type": "COLLATE",
+          "named": true
+        },
+        {
+          "type": "COMMA",
+          "named": true
+        },
+        {
+          "type": "CONCAT",
+          "named": true
+        },
+        {
+          "type": "DISTINCT",
+          "named": true
+        },
+        {
+          "type": "DOT",
+          "named": true
+        },
+        {
+          "type": "END",
+          "named": true
+        },
+        {
+          "type": "EQ",
+          "named": true
+        },
+        {
+          "type": "ESCAPE",
+          "named": true
+        },
+        {
+          "type": "EXISTS",
+          "named": true
+        },
+        {
+          "type": "FROM",
+          "named": true
+        },
+        {
+          "type": "GE",
+          "named": true
+        },
+        {
+          "type": "GT",
+          "named": true
+        },
+        {
+          "type": "ID",
+          "named": true
+        },
+        {
+          "type": "IGNORE",
+          "named": true
+        },
+        {
+          "type": "INDEXED",
+          "named": true
+        },
+        {
+          "type": "IS",
+          "named": true
+        },
+        {
+          "type": "ISNULL",
+          "named": true
+        },
+        {
+          "type": "JOIN_KW",
+          "named": true
+        },
+        {
+          "type": "LE",
+          "named": true
+        },
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "LSHIFT",
+          "named": true
+        },
+        {
+          "type": "LT",
+          "named": true
+        },
+        {
+          "type": "MINUS",
+          "named": true
+        },
+        {
+          "type": "NE",
+          "named": true
+        },
+        {
+          "type": "NOT",
+          "named": true
+        },
+        {
+          "type": "NOTNULL",
+          "named": true
+        },
+        {
+          "type": "NULL",
+          "named": true
+        },
+        {
+          "type": "OR",
+          "named": true
+        },
+        {
+          "type": "ORDER",
+          "named": true
+        },
+        {
+          "type": "PLUS",
+          "named": true
+        },
+        {
+          "type": "PTR",
+          "named": true
+        },
+        {
+          "type": "RAISE",
+          "named": true
+        },
+        {
+          "type": "REM",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "RSHIFT",
+          "named": true
+        },
+        {
+          "type": "SLASH",
+          "named": true
+        },
+        {
+          "type": "STAR",
+          "named": true
+        },
+        {
+          "type": "STRING",
+          "named": true
+        },
+        {
+          "type": "VARIABLE",
+          "named": true
+        },
+        {
+          "type": "between_op",
+          "named": true
+        },
+        {
+          "type": "case_else",
+          "named": true
+        },
+        {
+          "type": "case_exprlist",
+          "named": true
+        },
+        {
+          "type": "case_operand",
+          "named": true
+        },
+        {
+          "type": "dbnm",
+          "named": true
+        },
+        {
+          "type": "distinct",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        },
+        {
+          "type": "exprlist",
+          "named": true
+        },
+        {
+          "type": "filter_over",
+          "named": true
+        },
+        {
+          "type": "in_op",
+          "named": true
+        },
+        {
+          "type": "likeop",
+          "named": true
+        },
+        {
+          "type": "nexprlist",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        },
+        {
+          "type": "paren_exprlist",
+          "named": true
+        },
+        {
+          "type": "raisetype",
+          "named": true
+        },
+        {
+          "type": "select",
+          "named": true
+        },
+        {
+          "type": "sortlist",
+          "named": true
+        },
+        {
+          "type": "term",
+          "named": true
+        },
+        {
+          "type": "typetoken",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "exprlist",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "nexprlist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "filter_clause",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "FILTER",
+          "named": true
+        },
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "WHERE",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "filter_over",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "filter_clause",
+          "named": true
+        },
+        {
+          "type": "over_clause",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "foreach_clause",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "EACH",
+          "named": true
+        },
+        {
+          "type": "FOR",
+          "named": true
+        },
+        {
+          "type": "ROW",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "frame_bound",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "CURRENT",
+          "named": true
+        },
+        {
+          "type": "FOLLOWING",
+          "named": true
+        },
+        {
+          "type": "PRECEDING",
+          "named": true
+        },
+        {
+          "type": "ROW",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "frame_bound_e",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "FOLLOWING",
+          "named": true
+        },
+        {
+          "type": "UNBOUNDED",
+          "named": true
+        },
+        {
+          "type": "frame_bound",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "frame_bound_s",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "PRECEDING",
+          "named": true
+        },
+        {
+          "type": "UNBOUNDED",
+          "named": true
+        },
+        {
+          "type": "frame_bound",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "frame_exclude",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "CURRENT",
+          "named": true
+        },
+        {
+          "type": "GROUP",
+          "named": true
+        },
+        {
+          "type": "NO",
+          "named": true
+        },
+        {
+          "type": "OTHERS",
+          "named": true
+        },
+        {
+          "type": "ROW",
+          "named": true
+        },
+        {
+          "type": "TIES",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "frame_exclude_opt",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "EXCLUDE",
+          "named": true
+        },
+        {
+          "type": "frame_exclude",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "frame_opt",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "AND",
+          "named": true
+        },
+        {
+          "type": "BETWEEN",
+          "named": true
+        },
+        {
+          "type": "frame_bound_e",
+          "named": true
+        },
+        {
+          "type": "frame_bound_s",
+          "named": true
+        },
+        {
+          "type": "frame_exclude_opt",
+          "named": true
+        },
+        {
+          "type": "range_or_rows",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "from",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "FROM",
+          "named": true
+        },
+        {
+          "type": "seltablist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fullname",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "DOT",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "generated",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "ID",
+          "named": true
+        },
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "groupby_opt",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "BY",
+          "named": true
+        },
+        {
+          "type": "GROUP",
+          "named": true
+        },
+        {
+          "type": "nexprlist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "having_opt",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "HAVING",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "idlist",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "COMMA",
+          "named": true
+        },
+        {
+          "type": "idlist",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "idlist_opt",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "idlist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "ifexists",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "EXISTS",
+          "named": true
+        },
+        {
+          "type": "IF",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "ifnotexists",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "EXISTS",
+          "named": true
+        },
+        {
+          "type": "IF",
+          "named": true
+        },
+        {
+          "type": "NOT",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "in_op",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "IN",
+          "named": true
+        },
+        {
+          "type": "NOT",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "indexed_by",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "BY",
+          "named": true
+        },
+        {
+          "type": "INDEXED",
+          "named": true
+        },
+        {
+          "type": "NOT",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "indexed_opt",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "indexed_by",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "init_deferred_pred_opt",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "DEFERRED",
+          "named": true
+        },
+        {
+          "type": "IMMEDIATE",
+          "named": true
+        },
+        {
+          "type": "INITIALLY",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "input",
+    "named": true,
+    "root": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "SEMI",
+          "named": true
+        },
+        {
+          "type": "cmd",
+          "named": true
+        },
+        {
+          "type": "explain",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "insert_cmd",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "INSERT",
+          "named": true
+        },
+        {
+          "type": "REPLACE",
+          "named": true
+        },
+        {
+          "type": "orconf",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "joinop",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "COMMA",
+          "named": true
+        },
+        {
+          "type": "JOIN",
+          "named": true
+        },
+        {
+          "type": "JOIN_KW",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "key_opt",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "KEY",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "kwcolumn_opt",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "COLUMNKW",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "likeop",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "LIKE_KW",
+          "named": true
+        },
+        {
+          "type": "MATCH",
+          "named": true
+        },
+        {
+          "type": "NOT",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "limit_opt",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "COMMA",
+          "named": true
+        },
+        {
+          "type": "LIMIT",
+          "named": true
+        },
+        {
+          "type": "OFFSET",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "lp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "LP",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "minus_num",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "FLOAT",
+          "named": true
+        },
+        {
+          "type": "INTEGER",
+          "named": true
+        },
+        {
+          "type": "MINUS",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "multiselect_op",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "ALL",
+          "named": true
+        },
+        {
+          "type": "EXCEPT",
+          "named": true
+        },
+        {
+          "type": "INTERSECT",
+          "named": true
+        },
+        {
+          "type": "UNION",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "mvalues",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "COMMA",
+          "named": true
+        },
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "mvalues",
+          "named": true
+        },
+        {
+          "type": "nexprlist",
+          "named": true
+        },
+        {
+          "type": "values",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "nexprlist",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "COMMA",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        },
+        {
+          "type": "nexprlist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "nm",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "ID",
+          "named": true
+        },
+        {
+          "type": "INDEXED",
+          "named": true
+        },
+        {
+          "type": "JOIN_KW",
+          "named": true
+        },
+        {
+          "type": "STRING",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "nmnum",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "DEFAULT",
+          "named": true
+        },
+        {
+          "type": "DELETE",
+          "named": true
+        },
+        {
+          "type": "ON",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        },
+        {
+          "type": "plus_num",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "nulls",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "FIRST",
+          "named": true
+        },
+        {
+          "type": "LAST",
+          "named": true
+        },
+        {
+          "type": "NULLS",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "on_using",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "ON",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "USING",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        },
+        {
+          "type": "idlist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "onconf",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "CONFLICT",
+          "named": true
+        },
+        {
+          "type": "ON",
+          "named": true
+        },
+        {
+          "type": "resolvetype",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "oneselect",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "SELECT",
+          "named": true
+        },
+        {
+          "type": "distinct",
+          "named": true
+        },
+        {
+          "type": "from",
+          "named": true
+        },
+        {
+          "type": "groupby_opt",
+          "named": true
+        },
+        {
+          "type": "having_opt",
+          "named": true
+        },
+        {
+          "type": "limit_opt",
+          "named": true
+        },
+        {
+          "type": "mvalues",
+          "named": true
+        },
+        {
+          "type": "orderby_opt",
+          "named": true
+        },
+        {
+          "type": "selcollist",
+          "named": true
+        },
+        {
+          "type": "values",
+          "named": true
+        },
+        {
+          "type": "where_opt",
+          "named": true
+        },
+        {
+          "type": "window_clause",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "orconf",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "OR",
+          "named": true
+        },
+        {
+          "type": "resolvetype",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "orderby_opt",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "BY",
+          "named": true
+        },
+        {
+          "type": "ORDER",
+          "named": true
+        },
+        {
+          "type": "sortlist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "over_clause",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "OVER",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        },
+        {
+          "type": "window",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "paren_exprlist",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "exprlist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "plus_num",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "FLOAT",
+          "named": true
+        },
+        {
+          "type": "INTEGER",
+          "named": true
+        },
+        {
+          "type": "PLUS",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "raisetype",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "ABORT",
+          "named": true
+        },
+        {
+          "type": "FAIL",
+          "named": true
+        },
+        {
+          "type": "ROLLBACK",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "range_or_rows",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "GROUPS",
+          "named": true
+        },
+        {
+          "type": "RANGE",
+          "named": true
+        },
+        {
+          "type": "ROWS",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "refact",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "ACTION",
+          "named": true
+        },
+        {
+          "type": "CASCADE",
+          "named": true
+        },
+        {
+          "type": "DEFAULT",
+          "named": true
+        },
+        {
+          "type": "NO",
+          "named": true
+        },
+        {
+          "type": "NULL",
+          "named": true
+        },
+        {
+          "type": "RESTRICT",
+          "named": true
+        },
+        {
+          "type": "SET",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "refarg",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "DELETE",
+          "named": true
+        },
+        {
+          "type": "INSERT",
+          "named": true
+        },
+        {
+          "type": "MATCH",
+          "named": true
+        },
+        {
+          "type": "ON",
+          "named": true
+        },
+        {
+          "type": "UPDATE",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        },
+        {
+          "type": "refact",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "refargs",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "refarg",
+          "named": true
+        },
+        {
+          "type": "refargs",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "resolvetype",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "IGNORE",
+          "named": true
+        },
+        {
+          "type": "REPLACE",
+          "named": true
+        },
+        {
+          "type": "raisetype",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "returning",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "RETURNING",
+          "named": true
+        },
+        {
+          "type": "selcollist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "savepoint_opt",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "SAVEPOINT",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "sclp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "COMMA",
+          "named": true
+        },
+        {
+          "type": "selcollist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "selcollist",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "DOT",
+          "named": true
+        },
+        {
+          "type": "STAR",
+          "named": true
+        },
+        {
+          "type": "as",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        },
+        {
+          "type": "sclp",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "select",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "RECURSIVE",
+          "named": true
+        },
+        {
+          "type": "WITH",
+          "named": true
+        },
+        {
+          "type": "selectnowith",
+          "named": true
+        },
+        {
+          "type": "wqlist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "selectnowith",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "multiselect_op",
+          "named": true
+        },
+        {
+          "type": "oneselect",
+          "named": true
+        },
+        {
+          "type": "selectnowith",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "seltablist",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "as",
+          "named": true
+        },
+        {
+          "type": "dbnm",
+          "named": true
+        },
+        {
+          "type": "exprlist",
+          "named": true
+        },
+        {
+          "type": "indexed_by",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        },
+        {
+          "type": "on_using",
+          "named": true
+        },
+        {
+          "type": "select",
+          "named": true
+        },
+        {
+          "type": "seltablist",
+          "named": true
+        },
+        {
+          "type": "stl_prefix",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "setlist",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "COMMA",
+          "named": true
+        },
+        {
+          "type": "EQ",
+          "named": true
+        },
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        },
+        {
+          "type": "idlist",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        },
+        {
+          "type": "setlist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "signed",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "minus_num",
+          "named": true
+        },
+        {
+          "type": "plus_num",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "sortlist",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "COMMA",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        },
+        {
+          "type": "nulls",
+          "named": true
+        },
+        {
+          "type": "sortlist",
+          "named": true
+        },
+        {
+          "type": "sortorder",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "sortorder",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "ASC",
+          "named": true
+        },
+        {
+          "type": "DESC",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "stl_prefix",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "joinop",
+          "named": true
+        },
+        {
+          "type": "seltablist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "table_option",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "WITHOUT",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "table_option_set",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "COMMA",
+          "named": true
+        },
+        {
+          "type": "table_option",
+          "named": true
+        },
+        {
+          "type": "table_option_set",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "tcons",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "CHECK",
+          "named": true
+        },
+        {
+          "type": "CONSTRAINT",
+          "named": true
+        },
+        {
+          "type": "FOREIGN",
+          "named": true
+        },
+        {
+          "type": "KEY",
+          "named": true
+        },
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "PRIMARY",
+          "named": true
+        },
+        {
+          "type": "REFERENCES",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "UNIQUE",
+          "named": true
+        },
+        {
+          "type": "autoinc",
+          "named": true
+        },
+        {
+          "type": "defer_subclause_opt",
+          "named": true
+        },
+        {
+          "type": "eidlist",
+          "named": true
+        },
+        {
+          "type": "eidlist_opt",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        },
+        {
+          "type": "onconf",
+          "named": true
+        },
+        {
+          "type": "refargs",
+          "named": true
+        },
+        {
+          "type": "sortlist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "tconscomma",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "COMMA",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "temp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "TEMP",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "term",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "BLOB",
+          "named": true
+        },
+        {
+          "type": "CTIME_KW",
+          "named": true
+        },
+        {
+          "type": "FLOAT",
+          "named": true
+        },
+        {
+          "type": "INTEGER",
+          "named": true
+        },
+        {
+          "type": "NULL",
+          "named": true
+        },
+        {
+          "type": "QNUMBER",
+          "named": true
+        },
+        {
+          "type": "STRING",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "trans_opt",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "TRANSACTION",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "transtype",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "DEFERRED",
+          "named": true
+        },
+        {
+          "type": "EXCLUSIVE",
+          "named": true
+        },
+        {
+          "type": "IMMEDIATE",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "tridxby",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "BY",
+          "named": true
+        },
+        {
+          "type": "INDEXED",
+          "named": true
+        },
+        {
+          "type": "NOT",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "trigger_cmd",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "DELETE",
+          "named": true
+        },
+        {
+          "type": "FROM",
+          "named": true
+        },
+        {
+          "type": "INTO",
+          "named": true
+        },
+        {
+          "type": "SET",
+          "named": true
+        },
+        {
+          "type": "UPDATE",
+          "named": true
+        },
+        {
+          "type": "from",
+          "named": true
+        },
+        {
+          "type": "idlist_opt",
+          "named": true
+        },
+        {
+          "type": "insert_cmd",
+          "named": true
+        },
+        {
+          "type": "orconf",
+          "named": true
+        },
+        {
+          "type": "select",
+          "named": true
+        },
+        {
+          "type": "setlist",
+          "named": true
+        },
+        {
+          "type": "tridxby",
+          "named": true
+        },
+        {
+          "type": "upsert",
+          "named": true
+        },
+        {
+          "type": "where_opt",
+          "named": true
+        },
+        {
+          "type": "xfullname",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "trigger_cmd_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "SEMI",
+          "named": true
+        },
+        {
+          "type": "trigger_cmd",
+          "named": true
+        },
+        {
+          "type": "trigger_cmd_list",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "trigger_decl",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "ON",
+          "named": true
+        },
+        {
+          "type": "TRIGGER",
+          "named": true
+        },
+        {
+          "type": "dbnm",
+          "named": true
+        },
+        {
+          "type": "foreach_clause",
+          "named": true
+        },
+        {
+          "type": "fullname",
+          "named": true
+        },
+        {
+          "type": "ifnotexists",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        },
+        {
+          "type": "temp",
+          "named": true
+        },
+        {
+          "type": "trigger_event",
+          "named": true
+        },
+        {
+          "type": "trigger_time",
+          "named": true
+        },
+        {
+          "type": "when_clause",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "trigger_event",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "DELETE",
+          "named": true
+        },
+        {
+          "type": "INSERT",
+          "named": true
+        },
+        {
+          "type": "OF",
+          "named": true
+        },
+        {
+          "type": "UPDATE",
+          "named": true
+        },
+        {
+          "type": "idlist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "trigger_time",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "AFTER",
+          "named": true
+        },
+        {
+          "type": "BEFORE",
+          "named": true
+        },
+        {
+          "type": "INSTEAD",
+          "named": true
+        },
+        {
+          "type": "OF",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "typename",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "ID",
+          "named": true
+        },
+        {
+          "type": "STRING",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "typetoken",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "COMMA",
+          "named": true
+        },
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "signed",
+          "named": true
+        },
+        {
+          "type": "typename",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "uniqueflag",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "UNIQUE",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "upsert",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "CONFLICT",
+          "named": true
+        },
+        {
+          "type": "DO",
+          "named": true
+        },
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "NOTHING",
+          "named": true
+        },
+        {
+          "type": "ON",
+          "named": true
+        },
+        {
+          "type": "RETURNING",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "SET",
+          "named": true
+        },
+        {
+          "type": "UPDATE",
+          "named": true
+        },
+        {
+          "type": "returning",
+          "named": true
+        },
+        {
+          "type": "selcollist",
+          "named": true
+        },
+        {
+          "type": "setlist",
+          "named": true
+        },
+        {
+          "type": "sortlist",
+          "named": true
+        },
+        {
+          "type": "upsert",
+          "named": true
+        },
+        {
+          "type": "where_opt",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "values",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "VALUES",
+          "named": true
+        },
+        {
+          "type": "nexprlist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "vinto",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "INTO",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "vtabarg",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "vtabarg",
+          "named": true
+        },
+        {
+          "type": "vtabargtoken",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "vtabarglist",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "COMMA",
+          "named": true
+        },
+        {
+          "type": "vtabarg",
+          "named": true
+        },
+        {
+          "type": "vtabarglist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "vtabargtoken",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "ANY",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "anylist",
+          "named": true
+        },
+        {
+          "type": "lp",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "when_clause",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "WHEN",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "where_opt",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "WHERE",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "where_opt_ret",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "RETURNING",
+          "named": true
+        },
+        {
+          "type": "WHERE",
+          "named": true
+        },
+        {
+          "type": "expr",
+          "named": true
+        },
+        {
+          "type": "selcollist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "window",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "BY",
+          "named": true
+        },
+        {
+          "type": "ORDER",
+          "named": true
+        },
+        {
+          "type": "PARTITION",
+          "named": true
+        },
+        {
+          "type": "frame_opt",
+          "named": true
+        },
+        {
+          "type": "nexprlist",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        },
+        {
+          "type": "orderby_opt",
+          "named": true
+        },
+        {
+          "type": "sortlist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "window_clause",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "WINDOW",
+          "named": true
+        },
+        {
+          "type": "windowdefn_list",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "windowdefn",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "AS",
+          "named": true
+        },
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        },
+        {
+          "type": "window",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "windowdefn_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "COMMA",
+          "named": true
+        },
+        {
+          "type": "windowdefn",
+          "named": true
+        },
+        {
+          "type": "windowdefn_list",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "with",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "RECURSIVE",
+          "named": true
+        },
+        {
+          "type": "WITH",
+          "named": true
+        },
+        {
+          "type": "wqlist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "withnm",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "nm",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "wqas",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "AS",
+          "named": true
+        },
+        {
+          "type": "MATERIALIZED",
+          "named": true
+        },
+        {
+          "type": "NOT",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "wqitem",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "LP",
+          "named": true
+        },
+        {
+          "type": "RP",
+          "named": true
+        },
+        {
+          "type": "eidlist_opt",
+          "named": true
+        },
+        {
+          "type": "select",
+          "named": true
+        },
+        {
+          "type": "withnm",
+          "named": true
+        },
+        {
+          "type": "wqas",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "wqlist",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "COMMA",
+          "named": true
+        },
+        {
+          "type": "wqitem",
+          "named": true
+        },
+        {
+          "type": "wqlist",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "xfullname",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "AS",
+          "named": true
+        },
+        {
+          "type": "DOT",
+          "named": true
+        },
+        {
+          "type": "nm",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "ABORT",
+    "named": true
+  },
+  {
+    "type": "ACTION",
+    "named": true
+  },
+  {
+    "type": "ADD",
+    "named": true
+  },
+  {
+    "type": "AFTER",
+    "named": true
+  },
+  {
+    "type": "ALL",
+    "named": true
+  },
+  {
+    "type": "ALTER",
+    "named": true
+  },
+  {
+    "type": "ALWAYS",
+    "named": true
+  },
+  {
+    "type": "ANALYZE",
+    "named": true
+  },
+  {
+    "type": "AND",
+    "named": true
+  },
+  {
+    "type": "ANY",
+    "named": true
+  },
+  {
+    "type": "AS",
+    "named": true
+  },
+  {
+    "type": "ASC",
+    "named": true
+  },
+  {
+    "type": "ATTACH",
+    "named": true
+  },
+  {
+    "type": "AUTOINCR",
+    "named": true
+  },
+  {
+    "type": "BEFORE",
+    "named": true
+  },
+  {
+    "type": "BEGIN",
+    "named": true
+  },
+  {
+    "type": "BETWEEN",
+    "named": true
+  },
+  {
+    "type": "BITAND",
+    "named": true
+  },
+  {
+    "type": "BITNOT",
+    "named": true
+  },
+  {
+    "type": "BITOR",
+    "named": true
+  },
+  {
+    "type": "BLOB",
+    "named": true
+  },
+  {
+    "type": "BY",
+    "named": true
+  },
+  {
+    "type": "CASCADE",
+    "named": true
+  },
+  {
+    "type": "CASE",
+    "named": true
+  },
+  {
+    "type": "CAST",
+    "named": true
+  },
+  {
+    "type": "CHECK",
+    "named": true
+  },
+  {
+    "type": "COLLATE",
+    "named": true
+  },
+  {
+    "type": "COLUMNKW",
+    "named": true
+  },
+  {
+    "type": "COMMA",
+    "named": true
+  },
+  {
+    "type": "COMMIT",
+    "named": true
+  },
+  {
+    "type": "CONCAT",
+    "named": true
+  },
+  {
+    "type": "CONFLICT",
+    "named": true
+  },
+  {
+    "type": "CONSTRAINT",
+    "named": true
+  },
+  {
+    "type": "CREATE",
+    "named": true
+  },
+  {
+    "type": "CTIME_KW",
+    "named": true
+  },
+  {
+    "type": "CURRENT",
+    "named": true
+  },
+  {
+    "type": "DATABASE",
+    "named": true
+  },
+  {
+    "type": "DEFAULT",
+    "named": true
+  },
+  {
+    "type": "DEFERRABLE",
+    "named": true
+  },
+  {
+    "type": "DEFERRED",
+    "named": true
+  },
+  {
+    "type": "DELETE",
+    "named": true
+  },
+  {
+    "type": "DESC",
+    "named": true
+  },
+  {
+    "type": "DETACH",
+    "named": true
+  },
+  {
+    "type": "DISTINCT",
+    "named": true
+  },
+  {
+    "type": "DO",
+    "named": true
+  },
+  {
+    "type": "DOT",
+    "named": true
+  },
+  {
+    "type": "DROP",
+    "named": true
+  },
+  {
+    "type": "EACH",
+    "named": true
+  },
+  {
+    "type": "ELSE",
+    "named": true
+  },
+  {
+    "type": "END",
+    "named": true
+  },
+  {
+    "type": "EQ",
+    "named": true
+  },
+  {
+    "type": "ESCAPE",
+    "named": true
+  },
+  {
+    "type": "EXCEPT",
+    "named": true
+  },
+  {
+    "type": "EXCLUDE",
+    "named": true
+  },
+  {
+    "type": "EXCLUSIVE",
+    "named": true
+  },
+  {
+    "type": "EXISTS",
+    "named": true
+  },
+  {
+    "type": "EXPLAIN",
+    "named": true
+  },
+  {
+    "type": "FAIL",
+    "named": true
+  },
+  {
+    "type": "FILTER",
+    "named": true
+  },
+  {
+    "type": "FIRST",
+    "named": true
+  },
+  {
+    "type": "FLOAT",
+    "named": true
+  },
+  {
+    "type": "FOLLOWING",
+    "named": true
+  },
+  {
+    "type": "FOR",
+    "named": true
+  },
+  {
+    "type": "FOREIGN",
+    "named": true
+  },
+  {
+    "type": "FROM",
+    "named": true
+  },
+  {
+    "type": "GE",
+    "named": true
+  },
+  {
+    "type": "GENERATED",
+    "named": true
+  },
+  {
+    "type": "GROUP",
+    "named": true
+  },
+  {
+    "type": "GROUPS",
+    "named": true
+  },
+  {
+    "type": "GT",
+    "named": true
+  },
+  {
+    "type": "HAVING",
+    "named": true
+  },
+  {
+    "type": "ID",
+    "named": true
+  },
+  {
+    "type": "IF",
+    "named": true
+  },
+  {
+    "type": "IGNORE",
+    "named": true
+  },
+  {
+    "type": "IMMEDIATE",
+    "named": true
+  },
+  {
+    "type": "IN",
+    "named": true
+  },
+  {
+    "type": "INDEX",
+    "named": true
+  },
+  {
+    "type": "INDEXED",
+    "named": true
+  },
+  {
+    "type": "INITIALLY",
+    "named": true
+  },
+  {
+    "type": "INSERT",
+    "named": true
+  },
+  {
+    "type": "INSTEAD",
+    "named": true
+  },
+  {
+    "type": "INTEGER",
+    "named": true
+  },
+  {
+    "type": "INTERSECT",
+    "named": true
+  },
+  {
+    "type": "INTO",
+    "named": true
+  },
+  {
+    "type": "IS",
+    "named": true
+  },
+  {
+    "type": "ISNULL",
+    "named": true
+  },
+  {
+    "type": "JOIN",
+    "named": true
+  },
+  {
+    "type": "JOIN_KW",
+    "named": true
+  },
+  {
+    "type": "KEY",
+    "named": true
+  },
+  {
+    "type": "LAST",
+    "named": true
+  },
+  {
+    "type": "LE",
+    "named": true
+  },
+  {
+    "type": "LIKE_KW",
+    "named": true
+  },
+  {
+    "type": "LIMIT",
+    "named": true
+  },
+  {
+    "type": "LP",
+    "named": true
+  },
+  {
+    "type": "LSHIFT",
+    "named": true
+  },
+  {
+    "type": "LT",
+    "named": true
+  },
+  {
+    "type": "MATCH",
+    "named": true
+  },
+  {
+    "type": "MATERIALIZED",
+    "named": true
+  },
+  {
+    "type": "MINUS",
+    "named": true
+  },
+  {
+    "type": "NE",
+    "named": true
+  },
+  {
+    "type": "NO",
+    "named": true
+  },
+  {
+    "type": "NOT",
+    "named": true
+  },
+  {
+    "type": "NOTHING",
+    "named": true
+  },
+  {
+    "type": "NOTNULL",
+    "named": true
+  },
+  {
+    "type": "NULL",
+    "named": true
+  },
+  {
+    "type": "NULLS",
+    "named": true
+  },
+  {
+    "type": "OF",
+    "named": true
+  },
+  {
+    "type": "OFFSET",
+    "named": true
+  },
+  {
+    "type": "ON",
+    "named": true
+  },
+  {
+    "type": "OR",
+    "named": true
+  },
+  {
+    "type": "ORDER",
+    "named": true
+  },
+  {
+    "type": "OTHERS",
+    "named": true
+  },
+  {
+    "type": "OVER",
+    "named": true
+  },
+  {
+    "type": "PARTITION",
+    "named": true
+  },
+  {
+    "type": "PLAN",
+    "named": true
+  },
+  {
+    "type": "PLUS",
+    "named": true
+  },
+  {
+    "type": "PRAGMA",
+    "named": true
+  },
+  {
+    "type": "PRECEDING",
+    "named": true
+  },
+  {
+    "type": "PRIMARY",
+    "named": true
+  },
+  {
+    "type": "PTR",
+    "named": true
+  },
+  {
+    "type": "QNUMBER",
+    "named": true
+  },
+  {
+    "type": "QUERY",
+    "named": true
+  },
+  {
+    "type": "RAISE",
+    "named": true
+  },
+  {
+    "type": "RANGE",
+    "named": true
+  },
+  {
+    "type": "RECURSIVE",
+    "named": true
+  },
+  {
+    "type": "REFERENCES",
+    "named": true
+  },
+  {
+    "type": "REINDEX",
+    "named": true
+  },
+  {
+    "type": "RELEASE",
+    "named": true
+  },
+  {
+    "type": "REM",
+    "named": true
+  },
+  {
+    "type": "RENAME",
+    "named": true
+  },
+  {
+    "type": "REPLACE",
+    "named": true
+  },
+  {
+    "type": "RESTRICT",
+    "named": true
+  },
+  {
+    "type": "RETURNING",
+    "named": true
+  },
+  {
+    "type": "ROLLBACK",
+    "named": true
+  },
+  {
+    "type": "ROW",
+    "named": true
+  },
+  {
+    "type": "ROWS",
+    "named": true
+  },
+  {
+    "type": "RP",
+    "named": true
+  },
+  {
+    "type": "RSHIFT",
+    "named": true
+  },
+  {
+    "type": "SAVEPOINT",
+    "named": true
+  },
+  {
+    "type": "SELECT",
+    "named": true
+  },
+  {
+    "type": "SEMI",
+    "named": true
+  },
+  {
+    "type": "SET",
+    "named": true
+  },
+  {
+    "type": "SLASH",
+    "named": true
+  },
+  {
+    "type": "STAR",
+    "named": true
+  },
+  {
+    "type": "STRING",
+    "named": true
+  },
+  {
+    "type": "TABLE",
+    "named": true
+  },
+  {
+    "type": "TEMP",
+    "named": true
+  },
+  {
+    "type": "THEN",
+    "named": true
+  },
+  {
+    "type": "TIES",
+    "named": true
+  },
+  {
+    "type": "TO",
+    "named": true
+  },
+  {
+    "type": "TRANSACTION",
+    "named": true
+  },
+  {
+    "type": "TRIGGER",
+    "named": true
+  },
+  {
+    "type": "UNBOUNDED",
+    "named": true
+  },
+  {
+    "type": "UNION",
+    "named": true
+  },
+  {
+    "type": "UNIQUE",
+    "named": true
+  },
+  {
+    "type": "UPDATE",
+    "named": true
+  },
+  {
+    "type": "USING",
+    "named": true
+  },
+  {
+    "type": "VACUUM",
+    "named": true
+  },
+  {
+    "type": "VALUES",
+    "named": true
+  },
+  {
+    "type": "VARIABLE",
+    "named": true
+  },
+  {
+    "type": "VIEW",
+    "named": true
+  },
+  {
+    "type": "VIRTUAL",
+    "named": true
+  },
+  {
+    "type": "WHEN",
+    "named": true
+  },
+  {
+    "type": "WHERE",
+    "named": true
+  },
+  {
+    "type": "WINDOW",
+    "named": true
+  },
+  {
+    "type": "WITH",
+    "named": true
+  },
+  {
+    "type": "WITHOUT",
+    "named": true
+  }
+]
