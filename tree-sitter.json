@@ -10,7 +10,8 @@
         "sqlite"
       ],
       "injection-regex": "^sqlite$",
-      "class-name": "TreeSitterSqlite"
+      "class-name": "TreeSitterSqlite",
+      "highlights": "queries/highlights.scm"
     }
   ],
   "metadata": {
@@ -19,13 +20,11 @@
     "description": "Sqlite grammar for tree-sitter",
     "authors": [
       {
-        "name": "Ali Saleem",
-        "url": ""
+        "name": "Ali Saleem"
       }
     ],
     "links": {
-      "repository": "https://github.com/tree-sitter/tree-sitter-sqlite",
-      "funding": ""
+      "repository": "https://github.com/tree-sitter/sqlite-tree-sitter"
     }
   },
   "bindings": {

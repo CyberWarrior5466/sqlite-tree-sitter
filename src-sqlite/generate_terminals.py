@@ -63,14 +63,7 @@ terminals = {
 }
 
 
-def generate_gramar(db: sqlite3.Connection):
-    terminals_str = ",".join(f"'{key}'" for key in terminals)
-    cu = db.execute(f"""
-        select name from symbol
-        where isTerminal
-            and name not in ({terminals_str})
-            and id in (select sym from rulerhs)
-    """)
+def generate_gramar(cu: sqlite3.Cursor):
     name: str
     for (name,) in cu:
         terminals[name] = f"/{name.lower()}/i"
@@ -79,12 +72,57 @@ def generate_gramar(db: sqlite3.Connection):
         print(f"{term}: () => {rhs},")
 
 
-def generate_highlights(db: sqlite3.Connection):
-    pass
+def generate_highlights(cu: sqlite3.Cursor):
+    name: str
+    for (name,) in cu:
+        print(f"({name}) @keyword")
+
+    print("""(CTIME_KW) @keyword
+(JOIN_KW) @keyword
+(LIKE_KW) @keyword
+(COLUMNKW) @keyword
+(AUTOINCR) @keyword
+(STRING) @string
+(VARIABLE) @variable
+(COMMA) @punctuation.delimiter
+(SEMI) @punctuation
+[(LP) (RP)] @punctuation.bracket
+[(INTEGER) (FLOAT) (QNUMBER)] @number
+[
+    (PLUS)
+    (STAR)
+    (SLASH)
+    (REM)
+    (EQ)
+    (LE)
+    (NE)
+    (LSHIFT)
+    (LT)
+    (GE)
+    (RSHIFT)
+    (GT)
+    (BITAND)
+    (BITNOT)
+    (BITOR)
+    (CONCAT)
+    (PTR)
+    ] @operator
+
+(typetoken) @type.builtin
+(columnname (nm) @property)
+""")
 
 
 if __name__ == "__main__":
     db = sqlite3.connect("src-sqlite/parse.db")
-    # generate_gramar(db)
 
-    generate_highlights(db)
+    terminals_str = ",".join(f"'{key}'" for key in terminals)
+    cu = db.execute(f"""
+        select name from symbol
+        where isterminal
+            and name not in ({terminals_str})
+            and id in (select sym from rulerhs)
+    """)
+
+    # generate_gramar(cu)
+    generate_highlights(cu)
